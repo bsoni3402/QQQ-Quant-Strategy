@@ -127,5 +127,3 @@ jupyter notebook QQQ_Trading_Strategy_part_1.ipynb
 ## Disclaimer
 
 This project is for educational purposes only. Past backtest performance does not guarantee future results. Nothing here constitutes financial advice.
-# QQQ-Quant-Strategy
-# QQQ-Quant-Strategy
